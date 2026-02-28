@@ -1,0 +1,10 @@
+{
+  "name": "Gia Đình App",
+  "short_name": "Gia Đình",
+  "description": "Quản lý sự kiện và gia phả",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
